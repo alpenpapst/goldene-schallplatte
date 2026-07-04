@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Goldene Schallplatte | Ich bin der Alpenpapst</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: lightgrey;
+      font-size: 16px;
+      color: #555;
+      font-family: "Lucida Grande", Verdana, Arial, Helvetica, sans-serif;
+      min-height: 100vh;
+    }
+
+    #page {
+      max-width: 860px;
+      width: 100%;
+      margin: 0 auto;
+      background: white;
+      min-height: 100vh;
+      padding-bottom: 40px;
+    }
+
+    #header {
+      padding: 0 20px 20px 20px;
+      text-align: center;
+      border-bottom: 3px solid #005FE5;
+      background: url('background.gif') no-repeat center top;
+      background-size: cover;
+      padding-top: clamp(80px, 18vw, 220px);
+    }
+
+    #header img {
+      max-width: min(300px, 80%);
+      margin-bottom: 12px;
+    }
+
+    #header h1 {
+      font-size: clamp(1.4em, 5vw, 2.2em);
+      color: #005FE5;
+      font-weight: bold;
+      letter-spacing: 0.02em;
+    }
+
+    #header .subtitle {
+      font-size: clamp(1em, 3vw, 1.2em);
+      color: #888;
+      margin-top: 0.3em;
+    }
+
+    #content {
+      padding: 24px 20px;
+    }
+
+    .player-box {
+      background: #f0f4ff;
+      border: 1px solid #c0d0f0;
+      border-radius: 4px;
+      padding: 20px;
+      margin-bottom: 28px;
+      text-align: center;
+    }
+
+    .player-box p {
+      margin-bottom: 10px;
+      font-size: 1em;
+      color: #555;
+    }
+
+    audio {
+      width: 100%;
+    }
+
+    h2 {
+      font-size: 1.3em;
+      color: #005FE5;
+      font-weight: bold;
+      margin: 1.8em 0 0.8em 0;
+      border-bottom: 1px solid #dde6ff;
+      padding-bottom: 4px;
+    }
+
+    .section-label {
+      font-size: 0.8em;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #aaa;
+      margin-bottom: 0.3em;
+    }
+
+    .strophe, .refrain, .bridge, .coda {
+      margin-bottom: 1.6em;
+      line-height: 1.9;
+      font-size: 1.05em;
+    }
+
+    .refrain {
+      background: #f5f7ff;
+      border-left: 4px solid #005FE5;
+      padding: 14px 16px;
+      border-radius: 0 4px 4px 0;
+    }
+
+    .coda {
+    }
+
+    #footer {
+      margin: 40px 20px 0 20px;
+      padding-top: 16px;
+      border-top: 1px solid #ddd;
+      color: #aaa;
+      font-size: 0.9em;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+  <div id="page">
+
+    <div id="header">
+      <img src="logo.png" alt="Der Alpenpapst" style="margin-bottom: 12px;" />
+      <h1>Ich bin der Alpenpapst!</h1>
+      <div class="subtitle">Goldene Schallplatte</div>
+    </div>
+
+    <div id="content">
+
+      <div class="player-box">
+        <p><strong>Ich bin der Alpenpapst</strong> &mdash; jetzt reinhören:</p>
+        <audio controls>
+          <source src="ich-bin-der-alpenpapst.mp3" type="audio/mpeg" />
+          Dein Browser unterstützt kein Audio-Element.
+        </audio>
+      </div>
+
+      <h2>Liedtext</h2>
+
+      <div class="section-label">Strophe 1</div>
+      <div class="strophe">
+        Ich heiß Michael Manfred Hibiskus,<br />
+        der Triebhafte, das bin ich.<br />
+        Ich bin Grillmeister und Künstler,<br />
+        und die Spülmaschine, die kenn nur ich.<br />
+        <br />
+        Mit Kanaldeckeln bau ich Hocker,<br />
+        mein Markenzeichen: Schrott wirkt.<br />
+        Und wenn einer kein Bier mitgebracht hat,<br />
+        dann frag ich: Warst du schon mal Segeln, du Wicht?
+      </div>
+
+      <div class="section-label">Refrain</div>
+      <div class="refrain">
+        Ich bin der Alpenpapst, gar keine Frage,<br />
+        ich trag den orangenen Overall durch jede Lage.<br />
+        Ei-Ei!, der Eierlikör wird eingeschenkt,<br />
+        und dann wird die Gehirnschale abgesenkt!<br />
+        <br />
+        Ich bin der Alpenpapst, Donnerwetter noch einmal,<br />
+        beim Grillen, beim Skifahren, überall.<br />
+        Mit Mausezahn Uschi und dem Enzian klar,<br />
+        so wird mein Geburtstag &mdash; wunderbar!
+      </div>
+
+      <div class="section-label">Strophe 2</div>
+      <div class="strophe">
+        Ich fahr mit dem Fahrrad nach Portugal,<br />
+        und beim Boule bin ich phänomenal.<br />
+        Ich kenn die Weingüter alle beim Namen,<br />
+        und Lakritz, das ess ich sowieso.<br />
+        <br />
+        Mein Schale Bräu, das schmeckt wie Heimat,<br />
+        als Singer-Song-Writer sing ich, was ich will,<br />
+        ich bin Beute-Opa und Beute-Vater,<br />
+        beim Skat, da wird es um mich niemals still.
+      </div>
+
+      <div class="section-label">Refrain</div>
+      <div class="refrain">
+        Ich bin der Alpenpapst, gar keine Frage,<br />
+        ich trag den orangenen Overall durch jede Lage.<br />
+        Ei-Ei!, der Eierlikör wird eingeschenkt,<br />
+        und dann wird die Gehirnschale abgesenkt!<br />
+        <br />
+        Ich bin der Alpenpapst, Donnerwetter noch einmal,<br />
+        beim Grillen, beim Skifahren, überall.<br />
+        Mit Mausezahn Uschi und dem Enzian klar,<br />
+        so wird mein Geburtstag &mdash; wunderbar!
+      </div>
+
+      <div class="section-label">Strophe 3</div>
+      <div class="strophe">
+        Und wer mich noch nicht kennt, dem fehlt das Allerbeste,<br />
+        denn ohne Alpenpapst gibt's keine richtigen Feste.<br />
+        Denn der klügere kippt nach, bis er der dümmere ist.<br />
+        Und wer recht hat, der gibt einen aus.<br />
+        <br />
+        Beim Bingo Bongo ruf ich: Hier sind die neuen Zahlen!<br />
+        und bei der Nudelei, da helf ich mit dem Fahren.<br />
+        Ich bau mir gerne immer einen neuen Grill &mdash;<br />
+        denn Heimwerken, das ist es was ein Alpenpapst will!
+      </div>
+
+      <div class="section-label">Bridge</div>
+      <div class="strophe">
+        Ich pack die Grillzange, ich lade den Bus,<br />
+        ich sage: Liebe Leute &mdash; das ist ein Genuss!
+      </div>
+
+      <div class="section-label">Refrain</div>
+      <div class="refrain">
+        Ich bin der Alpenpapst, gar keine Frage,<br />
+        ich trag den orangenen Overall durch jede Lage.<br />
+        Ei-Ei!, der Eierlikör wird eingeschenkt,<br />
+        und dann wird die Gehirnschale abgesenkt!<br />
+        <br />
+        Ich bin der Alpenpapst, Donnerwetter noch einmal,<br />
+        beim Grillen, beim Skifahren, überall.<br />
+        Mit Mausezahn Uschi und dem Enzian klar,<br />
+        so wird mein Geburtstag &mdash; wunderbar!
+      </div>
+
+      <div class="section-label">Coda</div>
+      <div class="coda">
+        Wunderbar... wunderbar...<br />
+        Alpenpapst &mdash; das war ich, das bin ich, das bleib ich!<br />
+        ... das ist klar!
+      </div>
+
+    </div>
+
+    <div id="footer">
+      <span>&copy; 2025 Der Alpenpapst</span>
+      <span>Schaut mal rein bei <a href="https://www.alpenpapst.de/" style="color:#005FE5">alpenpapst.de</a></span>
+    </div>
+
+  </div>
+</body>
+</html>
